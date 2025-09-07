@@ -11,6 +11,6 @@ config_version=5
 [application]
 
 config/name="20250906SimpleGame"
-run/main_scene="uid://d23iyyo0250s1"
+run/main_scene="uid://bwtqjj5bmu41f"
 config/features=PackedStringArray("4.4", "Forward Plus")
 config/icon="res://assets/icon.svg"

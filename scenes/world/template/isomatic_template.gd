@@ -1,7 +1,7 @@
 extends Node2D
 
-@onready var groud: TileMapLayer = $"0_groud"
-@onready var wall: TileMapLayer = $"1_wall_or_object"
+@onready var layer0: TileMapLayer = $"Layer0"
+@onready var layer1: TileMapLayer = $"Layer1"
 
 var hover_effect: Polygon2D
 
@@ -28,14 +28,14 @@ func setup_hover_polygon() -> void:
 
 func handle_hover_effect() -> void:
 	var mouse_pos = get_local_mouse_position()
-	var local_mouse_pos = groud.local_to_map(mouse_pos)
+	var local_mouse_pos = layer0.local_to_map(mouse_pos)
 	# Shifting this because the grid is misbehaving
 	var tile_pos = local_mouse_pos
-	var used_cells = groud.get_used_cells()
+	var used_cells = layer0.get_used_cells()
 
 	if used_cells.has(tile_pos):
 		# Convert tile position back to local coordinates for the hover effect
-		var local_pos = groud.map_to_local(local_mouse_pos)
+		var local_pos = layer0.map_to_local(local_mouse_pos)
 		hover_effect.position = local_pos
 		hover_effect.visible = true
 	else:

@@ -1,24 +1,25 @@
 [gd_scene load_steps=5 format=3 uid="uid://u7vobskx1qpr"]
 
-[ext_resource type="Script" uid="uid://cee82ehdgtt1t" path="res://scripts/utils/isomatic_template.gd" id="1_jmxng"]
-[ext_resource type="TileSet" uid="uid://b6qqe8dffo11v" path="res://setting/isomatic_dimond_down_32_16_0_groud.tres" id="1_mhdjd"]
-[ext_resource type="TileSet" uid="uid://dxptlgr2ych1n" path="res://setting/isomatic_dimond_down_32_16_1_wall_or_object.tres" id="3_5qjhp"]
-[ext_resource type="TileSet" uid="uid://day4kjanq486g" path="res://setting/isomatic_dimond_down_32_16_2_roof.tres" id="4_hpj8r"]
+[ext_resource type="Script" uid="uid://cee82ehdgtt1t" path="res://scenes/world/template/isomatic_template.gd" id="1_jmxng"]
+[ext_resource type="TileSet" uid="uid://b6qqe8dffo11v" path="res://setting/layer0.tres" id="1_mhdjd"]
+[ext_resource type="TileSet" uid="uid://dxptlgr2ych1n" path="res://setting/layer1.tres" id="3_5qjhp"]
+[ext_resource type="TileSet" uid="uid://day4kjanq486g" path="res://setting/layer2.tres" id="4_hpj8r"]
 
 [node name="Glass" type="Node2D"]
+y_sort_enabled = true
 script = ExtResource("1_jmxng")
 
-[node name="0_groud" type="TileMapLayer" parent="."]
+[node name="Layer0" type="TileMapLayer" parent="."]
 y_sort_enabled = true
 tile_set = ExtResource("1_mhdjd")
 
-[node name="1_wall_or_object" type="TileMapLayer" parent="."]
+[node name="Layer1" type="TileMapLayer" parent="."]
 z_index = 1
 y_sort_enabled = true
 tile_set = ExtResource("3_5qjhp")
 y_sort_origin = 1
 
-[node name="2_roof" type="TileMapLayer" parent="."]
+[node name="Layer2" type="TileMapLayer" parent="."]
 z_index = 2
 z_as_relative = false
 y_sort_enabled = true
