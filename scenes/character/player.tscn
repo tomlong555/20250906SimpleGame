@@ -9,12 +9,9 @@ radius = 10.198
 [node name="Player" type="Node2D"]
 
 [node name="CharacterBody2D" type="CharacterBody2D" parent="."]
-y_sort_enabled = true
 script = ExtResource("1_tum32")
 
-[node name="Sprite2D" type="Sprite2D" parent="CharacterBody2D"]
-
-[node name="Icon" type="Sprite2D" parent="CharacterBody2D/Sprite2D"]
+[node name="Icon" type="Sprite2D" parent="CharacterBody2D"]
 scale = Vector2(0.145508, 0.148438)
 texture = ExtResource("2_0vjlc")
 

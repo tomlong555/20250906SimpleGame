@@ -1,6 +1,15 @@
-[gd_resource type="TileSet" format=3 uid="uid://day4kjanq486g"]
+[gd_resource type="TileSet" load_steps=3 format=3 uid="uid://day4kjanq486g"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_hb38k"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_6r5yy"]
+texture = SubResource("CompressedTexture2D_hb38k")
+texture_region_size = Vector2i(32, 32)
+0:0/0 = 0
+0:1/0 = 0
 
 [resource]
 tile_shape = 1
 tile_layout = 5
 tile_size = Vector2i(32, 16)
+sources/0 = SubResource("TileSetAtlasSource_6r5yy")
