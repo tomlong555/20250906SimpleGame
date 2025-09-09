@@ -1,6 +1,6 @@
 [gd_scene load_steps=4 format=3 uid="uid://diop6ed8de8ag"]
 
-[ext_resource type="Script" uid="uid://3y2edovyhafs" path="res://scenes/character/player.gd" id="1_tum32"]
+[ext_resource type="Script" uid="uid://b8gfy01766rb5" path="res://scripts/utils/player.gd" id="1_tum32"]
 [ext_resource type="Texture2D" uid="uid://dg475yxv3dogw" path="res://assets/icon.svg" id="2_0vjlc"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_yewv4"]
@@ -9,9 +9,10 @@ radius = 4.0
 [node name="Player" type="Node2D"]
 z_index = 1
 y_sort_enabled = true
-script = ExtResource("1_tum32")
 
 [node name="CharacterBody2D" type="CharacterBody2D" parent="."]
+y_sort_enabled = true
+script = ExtResource("1_tum32")
 
 [node name="Icon" type="Sprite2D" parent="CharacterBody2D"]
 position = Vector2(4.76837e-07, 0)
